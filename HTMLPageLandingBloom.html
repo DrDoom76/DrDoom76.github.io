@@ -1,0 +1,284 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BloomAligner Seminar with Dr. Nicolas Najm</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap');
+
+        :root {
+            --primary-color: #004d99; /* Deep blue for professionalism */
+            --secondary-color: #e6f2ff; /* Light blue for contrast */
+            --accent-color: #ffd700; /* Gold for a touch of elegance */
+            --text-color: #333;
+            --light-text-color: #fff;
+            --font-main: 'Montserrat', sans-serif;
+            --font-heading: 'Playfair Display', serif;
+        }
+
+        body {
+            font-family: var(--font-main);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            background-color: var(--secondary-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: var(--light-text-color);
+            padding: 40px 20px;
+            border-bottom: 5px solid var(--accent-color);
+        }
+
+        header h1 {
+            font-family: ;
+            font-size: 2.5em;
+            margin-bottom: 0.2em;
+        }
+
+        header p {
+            font-size: 1.2em;
+            font-weight: 300;
+        }
+
+        .hero-section {
+            background: linear-gradient(rgba(0, 77, 153, 0.8), rgba(0, 77, 153, 0.8)), url('https://via.placeholder.com/1500x800.png?text=Modern+Orthodontic+Clinic') no-repeat center center/cover;
+            color: var(--light-text-color);
+            padding: 80px 20px;
+        }
+
+        .hero-content h2 {
+            font-family: ;
+            font-size: 3em;
+            margin-bottom: 0.5em;
+        }
+
+        .hero-content p {
+            font-size: 1.5em;
+            max-width: 600px;
+            margin: auto;
+        }
+        
+        .seminar-fee {
+            color: var(--accent-color);
+            font-weight: 700;
+            font-size: 2em;
+            margin-top: 10px;
+        }
+
+        .event-details {
+            background-color: var(--light-text-color);
+            padding: 40px 20px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .event-details h2 {
+            font-family: 
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .event-details .detail-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .event-details .detail-box {
+            background-color: var(--secondary-color);
+            padding: 20px;
+            border-radius: 10px;
+            width: 250px;
+        }
+
+        .event-details .detail-box h3 {
+            color: var(--primary-color);
+            font-size: 1.2em;
+        }
+
+        .speaker-section {
+            padding: 50px 20px;
+            background-color: var(--secondary-color);
+        }
+
+        .speaker-section h2 {
+            font-family: ;
+            color: var(--primary-color);
+            margin-bottom: 40px;
+        }
+
+        .speaker-profile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .speaker-profile img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid var(--accent-color);
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        .speaker-info h3 {
+            font-family:;
+            color: var(--primary-color);
+            font-size: 1.8em;
+            margin: 0;
+        }
+
+       
+        }
+
+        .speaker-info ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            margin-top: 20px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .speaker-info ul li {
+            background-color: var(--light-text-color);
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            border-left: 3px solid var(--primary-color);
+        }
+
+        .registration-section {
+            background-color: var(--primary-color);
+            color: var(--light-text-color);
+            padding: 50px 20px;
+        }
+
+        .registration-section h2 {
+            font-family: var(--font-heading);
+            margin-bottom: 20px;
+        }
+
+        .registration-button {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            text-decoration: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            font-weight: 700;
+            border-radius: 5px;
+            transition: transform 0.2s, background-color 0.2s;
+            display: inline-block;
+        }
+
+        .registration-button:hover {
+            transform: scale(1.05);
+            background-color: #e6c200;
+        }
+
+        footer {
+            padding: 20px;
+            background-color: #1a1a1a;
+            color: #ccc;
+            font-size: 0.9em;
+        }
+
+        /* Responsive Design */
+        @media (min-width: 768px) {
+            .speaker-profile {
+                flex-direction: row;
+                text-align: left;
+            }
+
+            .speaker-profile img {
+                margin-right: 40px;
+            }
+
+            .speaker-info {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>BloomAligner Philippines Presents</h1>
+            <p>An Exclusive Seminar for Dental Professionals</p>
+        </div>
+    </header>
+
+    <div class="hero-section">
+        <div class="container hero-content">
+            <h2>A Seminar with Dr. Nicolas Najm</h2>
+            <p>Discover the future of clear aligner therapy with BloomAligner, the affordable, French-made solution.</p>
+            <p class="seminar-fee">Seminar Fee: ₱1,500</p>
+        </div>
+    </div>
+
+    <div class="container speaker-section">
+        <h2>Meet the Founder & CEO</h2>
+        <div class="speaker-profile">
+           
+            <div class="speaker-info">
+                <h3>Dr. Nicolas Najm</h3>
+                <p>Founder & CEO of BloomAligners</p>
+                <ul>
+                    <li>Graduated from the prestigious University of Paris.</li>
+                    <li>Maintains an active Orthodontic practice in Tremblay-en-France.</li>
+                    <li>Has successfully treated over 7,000 cases of clear aligners.</li>
+                    <li>Recognized as a former Invisalign Diamond Class user and a former speaker for Accusmile.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="event-details">
+        <div class="container">
+            <h2>Event Details</h2>
+            <div class="detail-grid">
+                <div class="detail-box">
+                    <h3>Date</h3>
+                    <p>Monday, November 24, 2025</p>
+                </div>
+                <div class="detail-box">
+                    <h3>Time</h3>
+                    <p>9:00 AM - 3:00 PM</p>
+                </div>
+                <div class="detail-box">
+                    <h3>Location</h3>
+                    <p>Harolds Hotel<br>Timog Avenue, Quezon City</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="registration-section">
+        <div class="container">
+            <h2>Ready to Transform Your Practice?</h2>
+            <p>Limited slots available. Secure your place now to learn from an industry leader.</p>
+            <a href="#" class="registration-button">Register Now</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 BloomAligner Philippines. All rights reserved.</p>
+            <p>French Precision, Filipino Smiles.</p>
+        </div>
+    </footer>
+</body>
+</html>
